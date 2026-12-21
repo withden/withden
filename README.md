@@ -1,10 +1,10 @@
 # Hi, I'm Denish 👋
 
-### Design Engineer · Product Builder · Frontend Developer
+### Frontend & Design Engineer (Solo Product Builder)
 
 I build polished React component systems and developer-facing UI tools. I’m currently focused on **PaceUI**, a production-ready collection of components, blocks, starters, and templates built with shadcn and Base UI.
 
-I care about clean architecture, reusable interfaces, and helping developers ship faster. I’m open to **remote frontend, design systems, and DevTools roles**.
+I care about clean architecture, reusable interfaces, and helping developers ship faster.
 
 [Portfolio](https://withden.dev/) · [LinkedIn](https://linkedin.com/in/denish-navadiya-7033a5170) · [GitHub](https://github.com/withden)
 
@@ -14,8 +14,7 @@ I care about clean architecture, reusable interfaces, and helping developers shi
 
 | Project | What it is |
 | --- | --- |
-| **[PaceUI Pro](https://paceui.com)** | Premium motion components and blocks for React and Next.js; $15k+ in sales. |
-| **[PaceUI](https://paceui.com)** | Free components, blocks, and templates for React and Next.js, built with shadcn and Base UI. |
+| **[PaceUI](https://paceui.com)** | Free shadcn and Base UI components, blocks, and templates for React and Next.js; PaceUI Pro adds premium motion components and blocks ($15k+ in sales). |
 | **[SaaSKit](https://github.com/paceui/saaskit-starter)** | Open-source starter for launching SaaS products, with auth, payments, database, email, and storage. |
 | **[GSAP Components](https://github.com/paceui/gsap)** | Open-source animated components built with shadcn, GSAP, Next.js, and Fumadocs. |
 | **[Scalo](https://scalo.daisyui.com)** | 7+ landing pages and 30+ ready-to-use pages. |
